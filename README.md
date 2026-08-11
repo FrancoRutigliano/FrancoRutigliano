@@ -15,11 +15,10 @@
 
 <h2 align="left">A bit about me</h2>
 <pre>
-💻 Backend Developer.
-🔭 Content creator with over 20k followers on Instagram.
-🌟 I like Golang.
-🏋️‍♂️ Jiujitsu and gym.
-🏛️ Working at <a href="https://hetmo.com/" target="_blank">Hetmo</a>.
+💻 I like Go.
+🔭 Content creator.
+🏋️‍♂️ Jiu-jitsu.
+🏋️‍♂️ Gym.
 </pre>
 
 
